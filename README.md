@@ -69,13 +69,13 @@ The following are project areas from my résumé. Public source code and demonst
 
 ### Portfolio project concepts
 
-These are planned projects, not claims of completed implementations.
+Project concepts are listed with their current publication status. Unlinked concepts remain planned.
 
 | Project concept | Intended focus |
 | --- | --- |
 | AI Agentic Trajectory Benchmark | Evaluate multi-step agent actions, task completion and instruction compliance |
 | Automated Verifier & Grader Framework | Reproducible rule-based validation and quality checks |
-| LLM Evaluation & RLHF Framework | Response comparison, evaluation rubrics and structured human feedback |
+| [LLM Evaluation & RLHF Framework — EvalStudio](https://github.com/Raj-rathi-max/llm-evaluation-rlhf) | **Published:** pairwise evaluation dashboard, 24 synthetic cases, rule-based and lexical NLP scoring, human preference collection, optional LLM judge and lightweight reward baseline |
 | Business Data Analytics Dashboard | Data preparation, exploratory analysis and KPI visualization |
 | Cybersecurity AI Response Evaluator | Quality and safety assessment of security-related AI responses |
 | Audio Captioning & Evaluation Toolkit | Caption quality, language accuracy and audio evaluation |
