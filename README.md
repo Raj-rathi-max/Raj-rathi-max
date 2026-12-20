@@ -1,16 +1,106 @@
-## Hi there 👋
+# Raj Rathi
 
-<!--
-**Raj-rathi-max/Raj-rathi-max** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**AI & Generative AI Specialist | LLM Evaluation | Data Analytics | Multimodal QA**
 
-Here are some ideas to get you started:
+Meerut, Uttar Pradesh, India · [LinkedIn](https://www.linkedin.com/in/raj-rathi-/) · [Email](mailto:rajrathi703@gmail.com)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## About me
+
+I work at the intersection of generative AI, human feedback, data quality and AI system evaluation. My experience includes LLM response ranking, reasoning assessment, factual verification, prompt engineering, Computer Use Agent (CUA) trajectory review and multimodal annotation.
+
+I am currently a Generative AI Trainer and Data Partner at Outlier AI and am pursuing an M.Tech in Artificial Intelligence at Chaudhary Charan Singh University. My technical interests include AI agents, retrieval-augmented generation, automated verification and data-driven quality assurance.
+
+## Core expertise
+
+| Area | Skills and focus |
+| --- | --- |
+| **AI evaluation & alignment** | RLHF, human-in-the-loop (HITL), response ranking, instruction following, reasoning evaluation, factual accuracy, hallucination detection, structured feedback, CUA trajectory analysis, agent benchmarking |
+| **Programming & machine learning** | Python, SQL, NLP, scikit-learn, TensorFlow, PyTorch, Hugging Face Transformers, supervised and unsupervised learning, feature engineering, model training and evaluation, FastAPI |
+| **Generative AI & agents** | Prompt engineering, few-shot prompting, LangChain, RAG, embeddings, vector databases, LLM APIs, structured outputs, GPT, Claude, Gemini, Azure AI, Google Generative AI |
+| **Data analytics** | Excel, Power BI, Tableau, data cleaning and preprocessing, exploratory data analysis, statistical analysis, dashboards, dataset validation, QA metrics |
+| **Verification & automation** | Git, GitHub, Linux, Docker, pytest, unit testing, automated graders, edge-case testing, Harbor, Terminal-Bench, Claude Code, Codex, benchmark validation, n8n, Make, Zapier |
+| **Multimodal QA & creative editing** | CVAT, Label Studio, bounding boxes, segmentation, object classification and tracking, temporal and frame-by-frame annotation, video QA, Adobe Photoshop, thumbnails, image and video editing, photorealism, artifact detection, lighting and shadows, prompt-to-image alignment, identity and background preservation |
+| **Research & language QA** | Research writing, fact-checking, source verification, editorial and news evaluation, bias detection, contextual relevance, creative writing, scriptwriting, Hindi–English translation and transcription QA |
+
+## Professional experience
+
+### Outlier AI
+**Data Partner, Generative AI Trainer** · Jan 2025 – Present
+
+- Design reasoning prompts and assess LLM responses for accuracy, logical consistency and instruction compliance.
+- Rank outputs, identify hallucinations and provide structured RLHF feedback.
+
+**AI Annotation & LLM Evaluation Specialist** · Dec 2024 – Mar 2026
+
+- Evaluated AI-generated content for relevance, factual accuracy and response quality.
+- Conducted prompt analysis, dataset annotation and quality audits, with documented feedback.
+
+### TELUS International
+**CUA Data Annotation & AI Evaluation Specialist** · Mar 2024 – Nov 2025
+
+- Assessed multi-step browser and desktop agent interactions against task instructions.
+- Reviewed trajectories, documented edge cases and validated workflows for quality assurance.
+
+### Marcor
+**AI Evaluation Projects** · Aug 2024 – Jun 2025
+
+- Reviewed AI-dubbed audio for translation accuracy and multilingual quality.
+- Evaluated STEM content and LLM responses through structured ranking frameworks.
+
+### Freelance experience
+
+| Role | Period | Focus |
+| --- | --- | --- |
+| AI Prompt Engineer / Generative AI Specialist | 2024 – Present | Project work for Marcor and Amazon; prompt design, LLM automation workflows, resume analysis, content generation and prompt optimization |
+| Video & Image Editor / Creative QA | 2023 – Present | YouTube editing, thumbnails, Adobe Photoshop, visual realism, lighting, shadows, artifacts and preservation of identity/background |
+| Language Expert & AI Content Contributor | 2024 – Present | Hindi–English translation, transcription and linguistic validation of AI training data |
+| Website Designer | 2024 – Present | AI-assisted responsive portfolio and business websites, UI/UX and content presentation |
+
+## Portfolio
+
+The following are project areas from my résumé. Public source code and demonstrations will be linked here as they become available.
+
+### Selected freelance & portfolio projects
+
+- AI Business Automation Assistant
+- AI Customer Support Chatbot
+- AI Resume Analyzer & Job Matcher
+- YouTube Creative Editing Portfolio
+
+### Portfolio project concepts
+
+These are planned projects, not claims of completed implementations.
+
+| Project concept | Intended focus |
+| --- | --- |
+| AI Agentic Trajectory Benchmark | Evaluate multi-step agent actions, task completion and instruction compliance |
+| Automated Verifier & Grader Framework | Reproducible rule-based validation and quality checks |
+| LLM Evaluation & RLHF Framework | Response comparison, evaluation rubrics and structured human feedback |
+| Business Data Analytics Dashboard | Data preparation, exploratory analysis and KPI visualization |
+| Cybersecurity AI Response Evaluator | Quality and safety assessment of security-related AI responses |
+| Audio Captioning & Evaluation Toolkit | Caption quality, language accuracy and audio evaluation |
+
+## Education
+
+| Degree | Institution | Period |
+| --- | --- | --- |
+| M.Tech — Artificial Intelligence | Chaudhary Charan Singh University | 2026 – Present (Pursuing) |
+| B.Tech — Information Technology | Chaudhary Charan Singh University | 2022 – 2026 |
+
+## Certifications & coursework
+
+Learning and credential areas listed in my résumé (individual credential links are not yet published):
+
+- OpenAI Generative AI Coursework
+- Google Cloud Generative AI Certification
+- Microsoft Azure AI Certification
+- Coursera Generative AI Specialization
+- DeepLearning.AI Generative AI Certification
+
+## Languages
+
+**Hindi and English** — translation, transcription and multilingual content evaluation.
+
+## Connect
+
+[LinkedIn](https://www.linkedin.com/in/raj-rathi-/) · [Email](mailto:rajrathi703@gmail.com)
