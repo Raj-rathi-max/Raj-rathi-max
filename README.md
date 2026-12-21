@@ -62,7 +62,7 @@ The following are project areas from my résumé. Public source code and demonst
 
 ### Selected freelance & portfolio projects
 
-- AI Business Automation Assistant
+- [AI Business Automation Assistant — Sunflow](https://github.com/Raj-rathi-max/ai-business-automation-assistant) — **Published:** [Live demo](https://sunflow-raj.onrender.com) · 12 business workflow simulations, explainable NLP routing, policy gates, generated drafts and JSON audit exports.
 - AI Customer Support Chatbot
 - AI Resume Analyzer & Job Matcher
 - YouTube Creative Editing Portfolio
@@ -73,7 +73,7 @@ Project concepts are listed with their current publication status. Unlinked conc
 
 | Project concept | Intended focus |
 | --- | --- |
-| AI Agentic Trajectory Benchmark | Evaluate multi-step agent actions, task completion and instruction compliance |
+| [AI Agentic Trajectory Benchmark — AgentBench Studio](https://github.com/Raj-rathi-max/agentic-trajectory-benchmark) | **Published:** [Live demo](https://agentbench-studio-raj.onrender.com) · 10 suites, 30 synthetic trajectories, rule-based evaluation and review gates. |
 | Automated Verifier & Grader Framework | Reproducible rule-based validation and quality checks |
 | [LLM Evaluation & RLHF Framework — EvalStudio](https://github.com/Raj-rathi-max/llm-evaluation-rlhf) | **Published & live:** [Open live demo](https://evalstudio-raj.onrender.com) · pairwise evaluation dashboard, 24 synthetic cases, rule-based and lexical NLP scoring, browser-tab human preference collection, optional local LLM judge and lightweight reward baseline |
 | Business Data Analytics Dashboard | Data preparation, exploratory analysis and KPI visualization |
