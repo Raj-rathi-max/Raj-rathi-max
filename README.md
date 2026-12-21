@@ -76,7 +76,7 @@ Project concepts are listed with their current publication status. Unlinked conc
 | [AI Agentic Trajectory Benchmark — AgentBench Studio](https://github.com/Raj-rathi-max/agentic-trajectory-benchmark) | **Published:** [Live demo](https://agentbench-studio-raj.onrender.com) · 10 suites, 30 synthetic trajectories, rule-based evaluation and review gates. |
 | [Automated Verifier & Grader Framework — VeriForge](https://github.com/Raj-rathi-max/automated-verifier-grader-framework) | **Published:** [Live demo](https://veriforge-raj.onrender.com) · 18 synthetic fixtures across 6 suites, 11 configurable rule types, weighted scoring, critical gates, JSON/numeric checks, static Python AST and evidence exports. |
 | [LLM Evaluation & RLHF Framework — EvalStudio](https://github.com/Raj-rathi-max/llm-evaluation-rlhf) | **Published & live:** [Open live demo](https://evalstudio-raj.onrender.com) · pairwise evaluation dashboard, 24 synthetic cases, rule-based and lexical NLP scoring, browser-tab human preference collection, optional local LLM judge and lightweight reward baseline |
-| Business Data Analytics Dashboard | Data preparation, exploratory analysis and KPI visualization |
+| [Business Data Analytics Dashboard — LumenMetrics](https://github.com/Raj-rathi-max/business-data-analytics-dashboard) | **Published:** [Live demo](https://lumenmetrics-raj.onrender.com) · 4,044 validated synthetic orders, SQL KPI analytics, filterable dashboard, CSV export, ETL audits, 18 automated tests and GitHub Actions. |
 | Cybersecurity AI Response Evaluator | Quality and safety assessment of security-related AI responses |
 | Audio Captioning & Evaluation Toolkit | Caption quality, language accuracy and audio evaluation |
 
