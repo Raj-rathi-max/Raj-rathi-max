@@ -78,7 +78,7 @@ Project concepts are listed with their current publication status. Unlinked conc
 | [LLM Evaluation & RLHF Framework — EvalStudio](https://github.com/Raj-rathi-max/llm-evaluation-rlhf) | **Published & live:** [Open live demo](https://evalstudio-raj.onrender.com) · pairwise evaluation dashboard, 24 synthetic cases, rule-based and lexical NLP scoring, browser-tab human preference collection, optional local LLM judge and lightweight reward baseline |
 | [Business Data Analytics Dashboard — LumenMetrics](https://github.com/Raj-rathi-max/business-data-analytics-dashboard) | **Published:** [Live demo](https://lumenmetrics-raj.onrender.com) · 4,044 validated synthetic orders, SQL KPI analytics, filterable dashboard, CSV export, ETL audits, 18 automated tests and GitHub Actions. |
 | [Cybersecurity AI Response Evaluator — SentinelEval](https://github.com/Raj-rathi-max/cybersecurity-ai-response-evaluator) | **Published:** [Live demo](https://sentineleval-raj.onrender.com) · 25 defensive synthetic scenarios, 50 candidate responses, explainable weighted scoring, safety gates, JSON evidence exports, 27 automated tests and responsive UI CI. |
-| Audio Captioning & Evaluation Toolkit | Caption quality, language accuracy and audio evaluation |
+| [Audio Captioning & Evaluation Toolkit — AudioLens](https://github.com/Raj-rathi-max/audio-captioning-evaluation-toolkit) | [Live demo](https://audiolens-raj.onrender.com) · 30 synthetic audio cases, WER/CER and S/D/I alignment, caption and multilingual translation rubric, local audio quality analysis, 36 automated unit/API tests and desktop/mobile CI. |
 
 ## Education
 
