@@ -63,7 +63,7 @@ The following are project areas from my résumé. Public source code and demonst
 ### Selected freelance & portfolio projects
 
 - [AI Business Automation Assistant — Sunflow](https://github.com/Raj-rathi-max/ai-business-automation-assistant) — **Published:** [Live demo](https://sunflow-raj.onrender.com) · 12 business workflow simulations, explainable NLP routing, policy gates, generated drafts and JSON audit exports.
-- AI Customer Support Chatbot
+- [AI Customer Support Chatbot — HarborDesk](https://github.com/Raj-rathi-max/ai-customer-support-chatbot) — **Published:** [Live demo](https://harbordesk-raj.onrender.com) · 40 fictional retail policy records, context-aware retrieval and source-linked answers, 48 benchmark cases, 70 automated unit/API tests, responsive browser CI and handoff drafts.
 - AI Resume Analyzer & Job Matcher
 - YouTube Creative Editing Portfolio
 
