@@ -58,18 +58,18 @@ I am currently a Generative AI Trainer and Data Partner at Outlier AI and am pur
 
 ## Portfolio
 
-The following are project areas from my résumé. Published demos use CDN-hosted static interfaces with browser-side evaluation; they do not require the original free API services to wake up. Source repositories retain their original implementations; some projects include Python APIs. Unpublished projects remain planned.
+The following are project areas from my résumé. Published demos use CDN-hosted static interfaces with browser-side evaluation; they do not require the original free API services to wake up. Source repositories retain their original implementations; some projects include Python APIs. All ten listed portfolio projects now have published demos.
 
 ### Selected freelance & portfolio projects
 
 - [AI Business Automation Assistant — Sunflow](https://github.com/Raj-rathi-max/ai-business-automation-assistant) — **Published:** [Live demo](https://sunflow-demo-raj.onrender.com) · 12 business workflow simulations, explainable NLP routing, policy gates, generated drafts and JSON audit exports.
 - [AI Customer Support Chatbot — HarborDesk](https://github.com/Raj-rathi-max/ai-customer-support-chatbot) — **Published:** [Live demo](https://harbordesk-demo-raj.onrender.com) · 40 fictional retail policy records, context-aware retrieval and source-linked answers, 48 benchmark cases, 70 automated unit/API tests, responsive browser CI and handoff drafts.
 - [AI Resume Analyzer & Job Matcher — CareerLens](https://github.com/Raj-rathi-max/ai-resume-analyzer-job-matcher) — **Published:** [Live demo](https://careerlens-demo-raj.onrender.com) · 94 normalized skill concepts, ATS readability checks, lexical and concept-aware NLP similarity, skill gaps, 36 synthetic evaluation cases, 53 automated checks and private browser-side analysis.
-- YouTube Creative Editing Portfolio
+- [YouTube Creative Editing & Multimodal QA Portfolio — FrameProof](https://github.com/Raj-rathi-max/youtube-creative-editing-multimodal-qa) — **Published:** [Live demo](https://frameproof-demo-raj.onrender.com) · local image and thumbnail metrics, before/after comparison and difference heatmaps, sampled video QA, prompt visual-cue and human-review rubrics, 30 synthetic fixtures, 48 automated engine checks.
 
 ### Portfolio project concepts
 
-Project concepts are listed with their current publication status. Unlinked concepts remain planned.
+Project concepts are published with their respective demos and source repositories.
 
 | Project concept | Intended focus |
 | --- | --- |
