@@ -58,12 +58,12 @@ I am currently a Generative AI Trainer and Data Partner at Outlier AI and am pur
 
 ## Portfolio
 
-The following are project areas from my résumé. Public source code and demonstrations will be linked here as they become available.
+The following are project areas from my résumé. Published demos use CDN-hosted static interfaces with browser-side evaluation; they do not require the original free API services to wake up. Source repositories retain the original Python APIs. Unpublished projects remain planned.
 
 ### Selected freelance & portfolio projects
 
-- [AI Business Automation Assistant — Sunflow](https://github.com/Raj-rathi-max/ai-business-automation-assistant) — **Published:** [Live demo](https://sunflow-raj.onrender.com) · 12 business workflow simulations, explainable NLP routing, policy gates, generated drafts and JSON audit exports.
-- [AI Customer Support Chatbot — HarborDesk](https://github.com/Raj-rathi-max/ai-customer-support-chatbot) — **Published:** [Live demo](https://harbordesk-raj.onrender.com) · 40 fictional retail policy records, context-aware retrieval and source-linked answers, 48 benchmark cases, 70 automated unit/API tests, responsive browser CI and handoff drafts.
+- [AI Business Automation Assistant — Sunflow](https://github.com/Raj-rathi-max/ai-business-automation-assistant) — **Published:** [Live demo](https://sunflow-demo-raj.onrender.com) · 12 business workflow simulations, explainable NLP routing, policy gates, generated drafts and JSON audit exports.
+- [AI Customer Support Chatbot — HarborDesk](https://github.com/Raj-rathi-max/ai-customer-support-chatbot) — **Published:** [Live demo](https://harbordesk-demo-raj.onrender.com) · 40 fictional retail policy records, context-aware retrieval and source-linked answers, 48 benchmark cases, 70 automated unit/API tests, responsive browser CI and handoff drafts.
 - AI Resume Analyzer & Job Matcher
 - YouTube Creative Editing Portfolio
 
@@ -73,12 +73,12 @@ Project concepts are listed with their current publication status. Unlinked conc
 
 | Project concept | Intended focus |
 | --- | --- |
-| [AI Agentic Trajectory Benchmark — AgentBench Studio](https://github.com/Raj-rathi-max/agentic-trajectory-benchmark) | **Published:** [Live demo](https://agentbench-studio-raj.onrender.com) · 10 suites, 30 synthetic trajectories, rule-based evaluation and review gates. |
-| [Automated Verifier & Grader Framework — VeriForge](https://github.com/Raj-rathi-max/automated-verifier-grader-framework) | **Published:** [Live demo](https://veriforge-raj.onrender.com) · 18 synthetic fixtures across 6 suites, 11 configurable rule types, weighted scoring, critical gates, JSON/numeric checks, static Python AST and evidence exports. |
-| [LLM Evaluation & RLHF Framework — EvalStudio](https://github.com/Raj-rathi-max/llm-evaluation-rlhf) | **Published & live:** [Open live demo](https://evalstudio-raj.onrender.com) · pairwise evaluation dashboard, 24 synthetic cases, rule-based and lexical NLP scoring, browser-tab human preference collection, optional local LLM judge and lightweight reward baseline |
-| [Business Data Analytics Dashboard — LumenMetrics](https://github.com/Raj-rathi-max/business-data-analytics-dashboard) | **Published:** [Live demo](https://lumenmetrics-raj.onrender.com) · 4,044 validated synthetic orders, SQL KPI analytics, filterable dashboard, CSV export, ETL audits, 18 automated tests and GitHub Actions. |
-| [Cybersecurity AI Response Evaluator — SentinelEval](https://github.com/Raj-rathi-max/cybersecurity-ai-response-evaluator) | **Published:** [Live demo](https://sentineleval-raj.onrender.com) · 25 defensive synthetic scenarios, 50 candidate responses, explainable weighted scoring, safety gates, JSON evidence exports, 27 automated tests and responsive UI CI. |
-| [Audio Captioning & Evaluation Toolkit — AudioLens](https://github.com/Raj-rathi-max/audio-captioning-evaluation-toolkit) | [Live demo](https://audiolens-raj.onrender.com) · 30 synthetic audio cases, WER/CER and S/D/I alignment, caption and multilingual translation rubric, local audio quality analysis, 36 automated unit/API tests and desktop/mobile CI. |
+| [AI Agentic Trajectory Benchmark — AgentBench Studio](https://github.com/Raj-rathi-max/agentic-trajectory-benchmark) | **Published:** [Live demo](https://agentbench-studio-demo-raj.onrender.com) · 10 suites, 30 synthetic trajectories, rule-based evaluation and review gates. |
+| [Automated Verifier & Grader Framework — VeriForge](https://github.com/Raj-rathi-max/automated-verifier-grader-framework) | **Published:** [Live demo](https://veriforge-demo-raj.onrender.com) · 18 synthetic fixtures across 6 suites, 11 configurable rule types, weighted scoring, critical gates, JSON/numeric checks, static Python AST and evidence exports. |
+| [LLM Evaluation & RLHF Framework — EvalStudio](https://github.com/Raj-rathi-max/llm-evaluation-rlhf) | **Published & live:** [Open live demo](https://evalstudio-demo-raj.onrender.com) · pairwise evaluation dashboard, 24 synthetic cases, rule-based and lexical NLP scoring, browser-tab human preference collection, optional local LLM judge and lightweight reward baseline |
+| [Business Data Analytics Dashboard — LumenMetrics](https://github.com/Raj-rathi-max/business-data-analytics-dashboard) | **Published:** [Live demo](https://lumenmetrics-demo-raj.onrender.com) · 4,044 validated synthetic orders, SQL KPI analytics, filterable dashboard, CSV export, ETL audits, 18 automated tests and GitHub Actions. |
+| [Cybersecurity AI Response Evaluator — SentinelEval](https://github.com/Raj-rathi-max/cybersecurity-ai-response-evaluator) | **Published:** [Live demo](https://sentineleval-demo-raj.onrender.com) · 25 defensive synthetic scenarios, 50 candidate responses, explainable weighted scoring, safety gates, JSON evidence exports, 27 automated tests and responsive UI CI. |
+| [Audio Captioning & Evaluation Toolkit — AudioLens](https://github.com/Raj-rathi-max/audio-captioning-evaluation-toolkit) | [Live demo](https://audiolens-demo-raj.onrender.com) · 30 synthetic audio cases, WER/CER and S/D/I alignment, caption and multilingual translation rubric, local audio quality analysis, 36 automated unit/API tests and desktop/mobile CI. |
 
 ## Education
 
