@@ -58,13 +58,13 @@ I am currently a Generative AI Trainer and Data Partner at Outlier AI and am pur
 
 ## Portfolio
 
-The following are project areas from my résumé. Published demos use CDN-hosted static interfaces with browser-side evaluation; they do not require the original free API services to wake up. Source repositories retain the original Python APIs. Unpublished projects remain planned.
+The following are project areas from my résumé. Published demos use CDN-hosted static interfaces with browser-side evaluation; they do not require the original free API services to wake up. Source repositories retain their original implementations; some projects include Python APIs. Unpublished projects remain planned.
 
 ### Selected freelance & portfolio projects
 
 - [AI Business Automation Assistant — Sunflow](https://github.com/Raj-rathi-max/ai-business-automation-assistant) — **Published:** [Live demo](https://sunflow-demo-raj.onrender.com) · 12 business workflow simulations, explainable NLP routing, policy gates, generated drafts and JSON audit exports.
 - [AI Customer Support Chatbot — HarborDesk](https://github.com/Raj-rathi-max/ai-customer-support-chatbot) — **Published:** [Live demo](https://harbordesk-demo-raj.onrender.com) · 40 fictional retail policy records, context-aware retrieval and source-linked answers, 48 benchmark cases, 70 automated unit/API tests, responsive browser CI and handoff drafts.
-- AI Resume Analyzer & Job Matcher
+- [AI Resume Analyzer & Job Matcher — CareerLens](https://github.com/Raj-rathi-max/ai-resume-analyzer-job-matcher) — **Published:** [Live demo](https://careerlens-demo-raj.onrender.com) · 94 normalized skill concepts, ATS readability checks, lexical and concept-aware NLP similarity, skill gaps, 36 synthetic evaluation cases, 53 automated checks and private browser-side analysis.
 - YouTube Creative Editing Portfolio
 
 ### Portfolio project concepts
